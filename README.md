@@ -95,4 +95,4 @@ ICT Division, University of Papua New Guinea
 
 ---
 
-Developed with the UPNG academic structure in mind. Feedback and contributions welcome — email [n30dyn4m1c+upnggpa@gmail.com](mailto:n30dyn4m1c+upnggpa@gmail.com).
+Developed with the UPNG academic structure in mind. Feedback and contributions welcome — email [neomalesa@protonmail.com](mailto:neomalesa@protonmail.com).
